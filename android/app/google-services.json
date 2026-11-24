@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "175805306128",
+    "project_id": "rapxi-857f0",
+    "storage_bucket": "rapxi-857f0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:175805306128:android:1fa757ed27045c30930195",
+        "android_client_info": {
+          "package_name": "com.example.mi_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSzusdKFqmDdayytEhiSUwfLiVtxp7Kyc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
