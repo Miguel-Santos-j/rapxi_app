@@ -77,4 +77,4 @@ flutter run -d chrome
 Proyecto desarrollado en el SENA, Quibdó, Chocó 💙
 
 - Miguel Santos
-- (agrega aquí a tus compañeros)
+
